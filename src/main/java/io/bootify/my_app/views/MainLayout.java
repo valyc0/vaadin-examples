@@ -54,7 +54,8 @@ public class MainLayout extends AppLayout {
                 createNavItem("Gestione Struttura", TreeStructureManagementView.class, VaadinIcon.TREE_TABLE),
                 createNavItem("AI Chatbot", ChatbotView.class, VaadinIcon.COMMENT_ELLIPSIS),
                 createNavItem("Google Search", GoogleSearchView.class, VaadinIcon.GLOBE),
-                createNavItem("Demo Async", AsyncDemoView.class, VaadinIcon.REFRESH)
+                createNavItem("Demo Async", AsyncDemoView.class, VaadinIcon.REFRESH),
+                createNavItem("Demo DateTime", DateTimeDemoView.class, VaadinIcon.CALENDAR_CLOCK)
         );
 
         navigation.setPadding(true);
